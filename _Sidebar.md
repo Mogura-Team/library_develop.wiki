@@ -7,3 +7,4 @@
 ### 当システム関連
 * [MyBatis 使い方メモ](https://qiita.com/opengl-8080/items/a9b5d4038f19d4813ee6)
 * [Javaで業務系システムを開発するときの鉄板構成(2015年12月版)](https://qiita.com/tag1216/items/c53d7c76ee4a4b4337cf)
+* [eclipse 4.6でspring 4.7.3ベースのMVCプロジェクトを作成する](https://qiita.com/Munets/items/386ce6c7cd49fb4b5a0e)
